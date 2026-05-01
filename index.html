@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>LinkedIn Demo: Vakoverstijgend Werken - Politie Academie</title>
+    <style>
+        :root { --p-blue: #1a2a3a; --p-gold: #b08d57; --p-grey: #f0f2f5; --p-alert: #a94442; }
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: var(--p-grey); margin: 0; display: flex; flex-direction: column; height: 100vh; color: #333; overflow: hidden; }
+        
+        #header { background: var(--p-blue); color: white; padding: 12px 30px; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--p-gold); flex-shrink: 0; }
+        h1 { margin: 0; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+
+        .main-layout { display: grid; grid-template-columns: 1fr 450px; gap: 20px; padding: 20px; height: calc(100vh - 70px); overflow: hidden; box-sizing: border-box; }
+        .work-container { display: flex; flex-direction: column; gap: 15px; overflow-y: auto; }
+        
+        /* Video Styling */
+        .video-wrapper { position: relative; padding-bottom: 56.25%; height: 0; background: #000; border: 1px solid var(--p-blue); }
+        .video-wrapper iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+        .video-label { position: absolute; top: 5px; left: 10px; color: white; background: rgba(0,0,0,0.6); padding: 2px 8px; font-size: 0.7rem; z-index: 10; font-weight: bold; }
+        
+        /* De uitnodigende LinkedIn tekstvakken */
+        .promo-box { 
+            background: var(--p-blue); 
+            color: white; 
+            padding: 20px; 
+            border-left: 8px solid var(--p-gold);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            animation: pulse-border 2s infinite;
+        }
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 0 0px rgba(176, 141, 87, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(176, 141, 87, 0); }
+            100% { box-shadow: 0 0 0 0px rgba(176, 141, 87, 0); }
+        }
+
+        .pv-section { background: white; padding: 20px; border-top: 5px solid var(--p-blue); flex-grow: 1; display: flex; flex-direction: column; min-height: 250px; }
+        textarea { flex-grow: 1; width: 100%; padding: 15px; font-family: 'Courier New', monospace; font-size: 1rem; border: 1px solid #ccc; background: #fffdf5; resize: none; line-height: 1.5; }
+
+        .sidebar { display: flex; flex-direction: column; gap: 15px; height: 100%; overflow-y: auto; padding-right: 5px; }
+        .wet-box { background: white; border: 1px solid #ddd; padding: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        
+        .box-header { font-weight: bold; color: var(--p-blue); border-bottom: 2px solid var(--p-gold); margin-bottom: 10px; padding-bottom: 5px; text-transform: uppercase; position: sticky; top: 0; background: white; z-index: 5; }
+        .wet-artikel { background: #f9f9f9; padding: 10px; border-left: 3px solid var(--p-blue); margin-bottom: 15px; font-size: 0.85rem; }
+        
+        .cta-link { display: block; background: var(--p-gold); color: white; text-align: center; padding: 10px; text-decoration: none; font-weight: bold; margin-top: 10px; border-radius: 2px; }
+    </style>
+</head>
+<body>
+
+<div id="header">
+    <h1>POLITIE ACADEMIE | BIJLMER ARENA | DOSSIER 09-WWM (DEMO)</h1>
+    <div style="font-weight:bold; color:var(--p-gold);">VAKOVERSTIJGEND ONDERWIJS</div>
+</div>
+
+<div class="main-layout">
+    <div class="work-container">
+        <div class="video-wrapper">
+            <div class="video-label">BEELD 1: OBSERVATIE (DEMO-MODUS)</div>
+            <iframe src="https://www.youtube.com/embed/S2T1FcwnGEg" allowfullscreen></iframe>
+        </div>
+
+        <div class="promo-box">
+            <h3 style="margin:0 0 10px 0; color: var(--p-gold);">🚨 Benieuwd naar de werkelijke beelden?</h3>
+            <p style="margin:0; font-size: 1rem; line-height: 1.5;">
+                In deze module observeren aspiranten echte, vertrouwelijke casuïstiek om juridische bestanddeelteksten en de WWM correct toe te passen. 
+                <strong>Wil jij deze video's ook in jouw dossier? Meld je dan aan voor de politieopleiding en werk mee aan een veiliger Nederland!</strong>
+            </p>
+        </div>
+
+        <div class="pv-section">
+            <div class="box-header">MIJN PROCES-VERBAAL VAN BEVINDINGEN</div>
+            <textarea placeholder="Op dag [DAG], datum [DATUM] nam ik het volgende waar... (Typ hier uw verslag)"></textarea>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <div class="wet-box">
+            <div class="box-header">WET WAPENS EN MUNITIE (WWM)</div>
+            
+            <div class="wet-artikel">
+                <strong>Artikel 1, sub 3</strong><br>
+                Vuurwapen: een voorwerp dat bestemd is om projectielen of stoffen door een loop af te schieten, waarvan de werking berust op het teweegbrengen van een scheikundige ontploffing of een andere scheikundige reactie.
+            </div>
+
+            <div class="wet-artikel">
+                <strong>Artikel 2 (Categorie-indeling)</strong><br>
+                - <strong>Categorie I:</strong> Blank wapen, verboden (stiletto, werpmes).<br>
+                - <strong>Categorie II:</strong> Krijgsmachtwapens, pepperspray, stroomstootwapen.<br>
+                - <strong>Categorie III:</strong> Pistolen, revolvers en geweren.<br>
+                - <strong>Categorie IV:</strong> Lucht/gasdrukwapens, zwaarden, bogen.
+            </div>
+
+            <div class="wet-artikel">
+                <strong>Aanwijzingen Omschrijving</strong><br>
+                Beschrijf objectief (Art. 1 WWM):<br>
+                1. <strong>Loop:</strong> Aanwezigheid en vorm.<br>
+                2. <strong>Slede:</strong> Bovenstuk van het object.<br>
+                3. <strong>Kamer:</strong> Waar de munitie wordt geladen.<br>
+                4. <strong>Kolf:</strong> De handgreep.<br>
+                5. <strong>Patroonhouder:</strong> Het magazijn.
+            </div>
+        </div>
+
+        <div class="wet-box" style="border-left: 4px solid var(--p-gold);">
+            <div class="box-header">Vakoverstijgende Kracht</div>
+            <p style="font-size: 0.85rem;">Deze tool integreert <b>Wetsleer</b>, <b>Taalvaardigheid</b> en <b>Digitalisering</b> in één real-time leeromgeving.</p>
+            <p style="font-size: 0.85rem; font-style: italic;">Bent u benieuwd naar deze didactische aanpak of wilt u een workshop organiseren? Neem contact op via LinkedIn.</p>
+            <a href="https://www.kombijdepolitie.nl" target="_blank" class="cta-link">WORD AGENT</a>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
